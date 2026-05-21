@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>Nhiệm vụ</title>
+
+<style>
+body{
+  margin:0;
+  font-family: Arial;
+  height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  background: radial-gradient(circle at bottom, #0b0f1a, #000);
+  color:#00ffe1;
+}
+
+.box{
+  text-align:center;
+  padding:40px;
+  width:360px;
+  border-radius:14px;
+
+  background: rgba(255,255,255,0.05);
+  backdrop-filter: blur(10px);
+
+  box-shadow: 0 0 20px rgba(0,255,225,0.2),
+              0 0 60px rgba(140,0,255,0.2);
+}
+
+h2{
+  color:#9b5cff;
+  text-shadow:0 0 10px #9b5cff;
+}
+
+input{
+  width:100%;
+  padding:12px;
+  margin-top:15px;
+  border:none;
+  border-radius:10px;
+
+  background:#0d1424;
+  color:#00ffe1;
+  text-align:center;
+}
+
+button{
+  width:100%;
+  margin-top:15px;
+  padding:12px;
+  border:none;
+  border-radius:10px;
+  cursor:pointer;
+
+  background: linear-gradient(90deg,#00ffe1,#7a5cff);
+  color:black;
+  font-weight:bold;
+  transition:0.2s;
+}
+
+button:hover{
+  transform:scale(1.05);
+}
+</style>
+</head>
+
+<body>
+
+<div class="box">
+  <h2>NHIỆM VỤ</h2>
+
+  <input id="link" value="https://link4m.net/3myp9" readonly>
+
+  <button onclick="copyLink()">COPY LINK</button>
+</div>
+
+<script>
+function copyLink(){
+  let link = document.getElementById("link").value;
+
+  navigator.clipboard.writeText(link).then(()=>{
+    alert("Đã copy link ✓");
+  });
+}
+</script>
+
+</body>
+</html>
